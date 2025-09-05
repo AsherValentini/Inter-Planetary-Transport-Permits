@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/prog.dir/src/submission.cpp.o -o prog 

@@ -1,0 +1,3 @@
+/home/asher/mock-dsa-tests/Inter-Planetary-Transport-Permits/build/CMakeFiles/prog.dir
+/home/asher/mock-dsa-tests/Inter-Planetary-Transport-Permits/build/CMakeFiles/edit_cache.dir
+/home/asher/mock-dsa-tests/Inter-Planetary-Transport-Permits/build/CMakeFiles/rebuild_cache.dir
